@@ -66,7 +66,7 @@ Today we have an opportunity to be part of God’s healing and restoration missi
 
 [![](/images/blog/2026-11-Newsletter-3.png)](https://www.biblegateway.com/passage/?search=Matthew%205%3A14-16&version=NIV)
 
-By living out Jesus’ teachings, we’re building our lives on him, the rock on which God’s kingdom stands. Every time we choose his upside-down way, we put **_“Thy kingdom come”_** into practice.
+Living out this message isn’t easy. But when we ask God in prayer, he gives us the strength. As we practice Jesus’ teachings, he begins to transform us and also the people around us. So forgive someone, serve quietly, or answer unkindness with grace, and let God’s kingdom shine through you.
 
 * * *
 
