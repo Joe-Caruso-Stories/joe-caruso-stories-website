@@ -62,7 +62,9 @@ The ultimate demonstration was the cross. Healing of the soul was Christ’s gre
 
 ### Today’s Kingdom Opportunity
 
-Today we have an opportunity to be part of God’s healing and restoration mission. Our world is broken by sin and in desperate need of salvation. We’ve been called to be a light in the darkness, not only to pray, “Thy kingdom come,” but to actively live out the upside-down message Jesus gave in the Sermon on the Mount.
+Today we have an opportunity to be part of God’s healing and restoration mission. Our world is broken by sin and in desperate need of salvation.
+
+We’ve been called to be a light in the darkness, not only to pray, “Thy kingdom come,” but to actively live out the upside-down message Jesus gave in the Sermon on the Mount.
 
 [![](/images/blog/2026-11-Newsletter-3.png)](https://www.biblegateway.com/passage/?search=Matthew%205%3A14-16&version=NIV)
 
