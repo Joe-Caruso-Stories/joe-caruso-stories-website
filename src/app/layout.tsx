@@ -23,6 +23,9 @@ export const metadata: Metadata = {
   },
   description:
     "Children's picture books by Joe Caruso that help kids see themselves the way God does.",
+  // Tells search engines each page's one official address (https, no www, no
+  // trailing slash). "./" resolves per page against metadataBase.
+  alternates: { canonical: "./" },
   icons: {
     // favicon.ico (small sizes) keeps the bigger, edge-to-edge mark for the
     // browser tab, which is never circularly cropped. These larger PNGs use
